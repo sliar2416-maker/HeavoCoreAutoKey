@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "heavycoreautokey",
+  "version": "${version}",
+  "name": "Heavy Core Auto Key",
+  "description": "Auto-uses Ominous Trial Key when the Ominous Vault displays a Heavy Core.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.heavycoreautokey.HeavyCoreAutoKey"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
